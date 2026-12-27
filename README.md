@@ -68,7 +68,7 @@ The Designer finishes the drawing. The Builder has two questions. Where do I sta
 
 Fair enough. Every point on a closed loop is a perfectly good starting point.
 
-This demo uses a scripted exchange. In the 3D view, the virtual robot follows the blue line for 10.28 m and returns to the start.
+This demo uses a scripted exchange. In 3D, a tripod-mounted total station tracks the virtual robot around the 10.28 m loop. The red dashes travel along the line of sight from the instrument to the prism on the robot.
 
 **Tech stack**　`TypeScript` `Three.js` `ROS 2`
 
