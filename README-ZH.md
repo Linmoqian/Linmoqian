@@ -1,37 +1,72 @@
-# 陈林峰 · Linfeng Chen
+<div align="center">
 
-[English](https://github.com/Linmoqian/Linmoqian/blob/main/README.md) · **中文** · [个人博客](https://linfengchen.com)
+<img src="assets/images/orbit-header.svg" alt="Linfeng Chen · AI × Biology × Robotics" width="100%">
 
-我在华南农业大学生命科学学院读生物科学。从小学起，我就混迹于各种机器人竞赛，填志愿时却专门奔着生物科学来了。
+**[English](https://github.com/Linmoqian/Linmoqian/blob/main/README.md)** | **[中文](https://github.com/Linmoqian/Linmoqian/blob/main/README-ZH.md)**　·　[个人博客](https://linfengchen.com)　·　[Yunfeng](https://github.com/Linmoqian/Yunfeng)　·　[claw_arm](https://github.com/Linmoqian/claw_arm)
 
-做机器人时，我得先想清楚它靠什么感知周围的环境，又该在什么时候转弯。后来在显微镜下看细胞运动，我也好奇，一个细胞沿着某个方向走了一段，接下来往哪儿转，和它刚才走过的路有多大关系？
+**生物学背景的 AI 开发者，关注生命、智能体与工程系统的交汇。**
 
-## 最近在做
+> **“边界不是终点，而是起点。”**
 
-### [云枫 · Yunfeng](https://github.com/Linmoqian/Yunfeng)
 
-我给自己写的个人智能体工作台，平时用它写代码，也用它做计算实验。做科研时，我先定下问题和评价指标，和云枫确认实验方案。每轮结束后，可以对照脚本和结果，决定下一轮改什么。
-
-### [Cell Runner · 贴壁细胞迁移仿真](https://github.com/Linmoqian/Cell-Runner-Rotor-Simulator)
-
-在中国科学院物理研究所实习时，我用 RT2 分析单细胞轨迹，比较细胞在绕柱和凹腔条件下的运动。我还做了一个 Runner-Rotor 仿真器，可以调节直行与转向的平均持续时间，观察轨迹怎样变化。
-
-[在浏览器里运行仿真，导出轨迹数据](https://cell-runner-rotor-simulator.vercel.app/)
-
-### [Pod Agent · 大豆表型高通量采集与育种分析](https://github.com/Linmoqian/pod-agent)
-
-华南农业大学 · 基因组变异和重组多态性实验室
-
-一张照片里挤满了豆荚时，怎么把它们逐个数清楚？我用 YOLO 检测豆荚和籽粒，定位籽粒中心。为了方便回查，我在 Pod Agent 里把原始照片和表型数据按实验批次关联起来，可以直接用自然语言查找记录。
-
-### X-line · 工业划线机器人
-
-我负责从机械设计、电控到视觉导航的开发。制图智能体根据自然语言指令绘制 CAD 图纸，施工智能体据此规划任务。机器人通过 ROS 2 接入全站仪和底盘，沿规划路径划线。
+</div>
 
 ---
 
-<details>
-<summary>一些随笔 · 关于生命、写作与工程</summary>
+## 关于我
+
+我对两个问题始终着迷：
+
+> 生命的底层代码是什么
+>
+> 虚拟智能如何认识世界、影响物理实体
+
+我希望做的不只是“能跑起来”的代码，
+而是**能够承载思想、映射现实、并持续演化的系统**。
+
+---
+
+## 精选项目
+
+### 01　[Yunfeng · 云枫](https://github.com/Linmoqian/Yunfeng)
+
+**云中之枫，匿于云中，而飒于林。**
+
+<p align="center">
+  <a href="https://github.com/Linmoqian/Yunfeng"><img src="assets/images/yunfeng.gif" alt="云枫 · 科研星河循环动画" width="400"></a>
+</p>
+
+我给自己的智能体取名叫云枫。写代码的时候，我希望它能读懂手头的工程。做研究的时候，我更想和它一起看看，上一次实验的结果，能不能给下一次尝试带来一点启发。
+
+**技术栈**　`TypeScript` `React` `Rust` `Pi SDK`
+
+**项目亮点**
+
+- 在本地工作台里切换开发与科研模式
+- 给定研究目标和评价指标，和云枫一起拟定实验方案
+- 随时查看每一轮的实验记录，调整下一步的探索方向
+
+---
+
+### 02　[claw_arm](https://github.com/Linmoqian/claw_arm)
+
+**Agent 控制机械臂**
+
+<p align="center">
+  <a href="https://github.com/Linmoqian/claw_arm"><img src="movie%20(1).gif" alt="Agent 控制机械臂演示" width="400"></a>
+</p>
+
+尝试将智能体逻辑接入机械臂控制流程，让决策系统与物理执行系统形成闭环。
+
+**技术栈：** `Python` `Agent` `Robotics` `Control`
+
+**项目亮点：**
+
+- 面向具身智能与智能控制场景
+- 关注“感知—决策—执行”的系统联动
+- 探索 Agent 在现实任务中的落地可能性
+
+---
 
 ## 我在思考什么
 
@@ -78,4 +113,8 @@ ATCG 写着生命最古老的程序，
 
 在探索生命与编写代码的间隙，我时常停下脚步，仰望星空，审视内心。技术可抵达星辰，唯思索能让灵魂落地生根。
 
-</details>
+---
+
+<p align="center">
+  <img src="assets/images/led.jpg" alt="LED 灯光作品" width="300">
+</p>

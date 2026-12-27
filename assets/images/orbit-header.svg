@@ -1,0 +1,40 @@
+<!-- GitHub 个人主页星轨页眉。Created on 2026-12-27，更新于 2026-12-27 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 252" width="1080" height="252" role="img" aria-labelledby="title">
+  <title id="title">Linfeng Chen · AI × Biology × Robotics</title>
+  <defs>
+    <radialGradient id="sky" cx=".72" cy=".6" r=".74">
+      <stop stop-color="#174058"/><stop offset=".58" stop-color="#10223e"/><stop offset="1" stop-color="#090f21"/>
+    </radialGradient>
+    <pattern id="stars" width="179" height="103" patternUnits="userSpaceOnUse">
+      <path d="M13 19h2M55 88h1M116 49h2M152 14h1M87 30h1M34 57h1M167 72h2" stroke="#bcdbf8" opacity=".6" stroke-width="1.5"/>
+    </pattern>
+    <g id="strand" fill="none" stroke-width="3">
+      <path d="M0 0Q36 -60 72 0T144 0" stroke="#6ce7da"/>
+      <path d="M0 0Q36 60 72 0T144 0" stroke="#aabafd"/>
+      <path d="M12 -16v32M24 -26v52M36 -30v60M48 -26v52M60 -16v32M84 -16v32M96 -26v52M108 -30v60M120 -26v52M132 -16v32" stroke="#b8f6ff" stroke-width="1.5" opacity=".58"/>
+    </g>
+  </defs>
+  <rect width="1080" height="252" rx="18" fill="url(#sky)"/>
+  <rect width="1080" height="252" rx="18" fill="url(#stars)"/>
+  <g fill="none" stroke="#739abd" stroke-width="1.1">
+    <ellipse cx="799" cy="129" rx="262" ry="76" transform="rotate(-17 799 129)"/>
+    <ellipse cx="799" cy="129" rx="224" ry="99" opacity=".5" transform="rotate(20 799 129)"/>
+    <circle cx="801" cy="126" r="106" opacity=".42" stroke-dasharray="2 7"/>
+  </g>
+  <g transform="translate(559 174) rotate(-22)">
+    <use href="#strand"/><use href="#strand" x="144"/>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M957 201l38 -78 -79 -51 -42 27" fill="none" stroke="#0a192b" stroke-width="31"/>
+    <path d="M957 201l38 -78 -79 -51 -42 27" fill="none" stroke="#bdd4ea" stroke-width="18"/>
+    <path d="M874 99l-17 -5 -12 8m29 -3 -4 17 -12 8" fill="none" stroke="#f8bf7e" stroke-width="5"/>
+    <path d="M923 214l8 -18h50l8 18z" fill="#a3c6dd"/>
+    <g fill="#16334e" stroke="#8ae5df" stroke-width="4"><circle cx="995" cy="123" r="14"/><circle cx="916" cy="72" r="12"/></g>
+  </g>
+  <g fill="#ffd19c"><circle cx="647" cy="70" r="4"/><circle cx="769" cy="217" r="4"/><path d="M844 94l3 11 11 3-11 3-3 11-3-11-11-3 11-3z"/></g>
+  <g font-family="Verdana,Arial,sans-serif">
+    <text x="58" y="78" font-size="15" letter-spacing="5" fill="#80e3d7">LINMOQIAN</text>
+    <text x="54" y="146" font-size="62" font-weight="bold" fill="#f6f9ff">Linfeng Chen</text>
+    <text x="58" y="192" font-size="20" letter-spacing="2" fill="#bdd3eb">AI × Biology × Robotics</text>
+  </g>
+</svg>

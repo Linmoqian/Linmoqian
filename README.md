@@ -1,37 +1,71 @@
-# Linfeng Chen · 陈林峰
+<div align="center">
 
-**English** · [中文](https://github.com/Linmoqian/Linmoqian/blob/main/README-ZH.md) · [Blog](https://linfengchen.com)
+<img src="assets/images/orbit-header.svg" alt="Linfeng Chen · AI × Biology × Robotics" width="100%">
 
-I study biological sciences at South China Agricultural University. I started competing in robotics in elementary school and chose biology when it came time to pick a major.
+**[English](https://github.com/Linmoqian/Linmoqian/blob/main/README.md)** | **[中文](https://github.com/Linmoqian/Linmoqian/blob/main/README-ZH.md)**　·　[Blog](https://linfengchen.com)　·　[Yunfeng](https://github.com/Linmoqian/Yunfeng)　·　[claw_arm](https://github.com/Linmoqian/claw_arm)
 
-When I build a robot, I have to decide what it can sense and when it should turn. Watching cells move under a microscope got me curious about a related question. How much does a cell’s recent path tell us about its next turn?
+**An AI developer with a biology background, exploring the intersection of life, agents, and engineered systems.**
 
-## What I’m working on
+> **"Boundaries are not endings, but beginnings."**
 
-### [Yunfeng · 云枫](https://github.com/Linmoqian/Yunfeng)
 
-I built Yunfeng as a local-first workspace for coding and computational research. I set a research question and a metric, then review the experiment plan with the agent. After each run, I can inspect the scripts alongside the results and steer the next experiment.
-
-### [Cell Runner · Adherent cell migration](https://github.com/Linmoqian/Cell-Runner-Rotor-Simulator)
-
-During my internship at the Institute of Physics, Chinese Academy of Sciences, I used RT2 to compare single-cell trajectories around pillars and inside cavities. I also built a Runner-Rotor simulator where you can vary the mean duration of runs and turns and see how the paths change.
-
-[Run the simulation in your browser and export trajectories](https://cell-runner-rotor-simulator.vercel.app/)
-
-### [Pod Agent · High-throughput soybean phenotyping](https://github.com/Linmoqian/pod-agent)
-
-South China Agricultural University · 基因组变异和重组多态性实验室
-
-I use YOLO to detect soybean pods and seeds in crowded images and locate seed centers. Pod Agent keeps each batch of measurements linked to the original images so I can look up experiment records in plain language.
-
-### X-line · Robotic line marking
-
-I work on the robot’s mechanical design, electronics, vision and navigation. One agent translates instructions into CAD drawings. A second plans the marking task from the drawing. The robot uses ROS 2 to interface with a surveying total station and the mobile base as it follows the planned path.
+</div>
 
 ---
 
-<details>
-<summary>Reflections on biology, writing and engineering</summary>
+## About Me
+
+I keep coming back to two questions.
+
+> How does life encode itself?
+>
+> How can an artificial mind understand and act on the physical world?
+
+I want to build systems that give ideas a tangible form, reflect the world around them, and keep evolving.
+
+---
+
+## Featured Projects
+
+### 01　[Yunfeng · 云枫](https://github.com/Linmoqian/Yunfeng)
+
+**A maple hidden in the clouds, rustling in the forest.**
+
+<p align="center">
+  <a href="https://github.com/Linmoqian/Yunfeng"><img src="assets/images/yunfeng.gif" alt="Yunfeng · Research Galaxy animation" width="400"></a>
+</p>
+
+I named my personal agent Yunfeng. When I write code, I want it to understand the project I’m working on. When I’m doing research, I want to ask it a different question. What can we learn from the last experiment that might change what we try next?
+
+**Tech stack**　`TypeScript` `React` `Rust` `Pi SDK`
+
+**Highlights**
+
+- Switch between development and research in a local-first workspace.
+- Set a research goal and a metric, then plan experiments with Yunfeng.
+- Review each run and steer the next experiment.
+
+---
+
+### 02　[claw_arm](https://github.com/Linmoqian/claw_arm)
+
+**Agent-controlled Robotic Arm**
+
+<p align="center">
+  <a href="https://github.com/Linmoqian/claw_arm"><img src="movie%20(1).gif" alt="Agent-controlled robotic arm" width="400"></a>
+</p>
+
+Integrating agent logic into robotic arm control, forming a closed loop between decision-making and physical execution.
+
+**Tech Stack:** `Python` `Agent` `Robotics` `Control`
+
+**Highlights:**
+
+- Designed for embodied intelligence and intelligent control scenarios
+- Focuses on "perception–decision–execution" system integration
+- Explores the practical deployment of agents in real-world tasks
+
+---
 
 ## Reflections
 
@@ -77,4 +111,8 @@ Kant said, two things fill the mind with ever-increasing awe —
 
 Between exploring life and writing code, I often pause to gaze at the stars and examine my heart. Technology can reach the stars, but only reflection lets the soul take root.
 
-</details>
+---
+
+<p align="center">
+  <img src="assets/images/led.jpg" alt="LED light display" width="300">
+</p>
