@@ -4,28 +4,19 @@
 
 **[English](https://github.com/Linmoqian/Linmoqian/blob/main/README.md)** | **[中文](https://github.com/Linmoqian/Linmoqian/blob/main/README-ZH.md)**　·　[Blog](https://linfengchen.com)　·　[Yunfeng](https://github.com/Linmoqian/Yunfeng)　·　[claw_arm](https://github.com/Linmoqian/claw_arm)
 
-**An AI developer with a biology background, exploring the intersection of life, agents, and engineered systems.**
-
-> **"Boundaries are not endings, but beginnings."**
-
+**I’m Linfeng Chen. I study biology, write code and tinker with robots.**
 
 </div>
 
 ---
 
-## About Me
+## About me
 
-I keep coming back to two questions.
+I started competing in robotics in elementary school. These days I study biology at South China Agricultural University. One of my favorite questions is how cells turn, so I track their paths under a microscope.
 
-> How does life encode itself?
->
-> How can an artificial mind understand and act on the physical world?
+Here are a couple of things I’ve had fun building. If you like tinkering too, I’d love to hear what you’re working on.
 
-I want to build systems that give ideas a tangible form, reflect the world around them, and keep evolving.
-
----
-
-## Featured Projects
+## Featured projects
 
 ### 01　[Yunfeng · 云枫](https://github.com/Linmoqian/Yunfeng)
 
@@ -35,83 +26,62 @@ I want to build systems that give ideas a tangible form, reflect the world aroun
   <a href="https://github.com/Linmoqian/Yunfeng"><img src="assets/images/yunfeng.gif" alt="Yunfeng · Research Galaxy animation" width="400"></a>
 </p>
 
-I named my personal agent Yunfeng. When I write code, I want it to understand the project I’m working on. When I’m doing research, I want to ask it a different question. What can we learn from the last experiment that might change what we try next?
+I named my personal agent Yunfeng. I use it to write code, then switch to research mode to figure out what experiment to run next.
+
+I set the question and the metric. Yunfeng proposes a plan and runs the scripts. I can look through the record of each run or step in and suggest a different direction.
+
+If Yunfeng runs experiments all night and finds out I was wrong, I’d still call that a night well spent. Especially since it was up all night and I wasn’t.
 
 **Tech stack**　`TypeScript` `React` `Rust` `Pi SDK`
-
-**Highlights**
-
-- Switch between development and research in a local-first workspace.
-- Set a research goal and a metric, then plan experiments with Yunfeng.
-- Review each run and steer the next experiment.
 
 ---
 
 ### 02　[claw_arm](https://github.com/Linmoqian/claw_arm)
 
-**Agent-controlled Robotic Arm**
+**I gave OpenClaw an arm.**
 
 <p align="center">
   <a href="https://github.com/Linmoqian/claw_arm"><img src="movie%20(1).gif" alt="Agent-controlled robotic arm" width="400"></a>
 </p>
 
-Integrating agent logic into robotic arm control, forming a closed loop between decision-making and physical execution.
+When OpenClaw came out, I wanted to see if I could talk a robotic arm into doing some work. I used Python to expose the arm’s controls as tools that OpenClaw could call from a plain-language instruction.
 
-**Tech Stack:** `Python` `Agent` `Robotics` `Control`
+“Move a little to the left” sounds perfectly clear until you have to implement it.
 
-**Highlights:**
+Whose left?
 
-- Designed for embodied intelligence and intelligent control scenarios
-- Focuses on "perception–decision–execution" system integration
-- Explores the practical deployment of agents in real-world tasks
+**Tech stack**　`Python` `OpenClaw` `Robotics`
 
 ---
 
-## Reflections
+<details>
+<summary><strong>What I think about · Notes on life, writing and engineering</strong></summary>
 
-ATCG writes life's most ancient program,
-each base pair, an information encoding spanning billions of years.
+### What I think about
 
-0 and 1 carry the pulse of a new era,
-every loop, every gradient update, approaching the boundary of some "artificial understanding."
+How does a collection of molecules end up conscious enough to sit here wondering how it all came together?
 
-When the microscope's eyepiece meets the display's glow, I see:
+Studying biology gave me a follow-up question to “What’s the source code of life?” If I read a cell’s entire DNA sequence, could I tell you which way it would move next?
 
-- A river flowing for four billion years: from single cells to consciousness
-- A river flowing for merely half a century: from computation to creation
-
-The true miracle does not happen at the center of any single discipline,
-but in those **boundary-blurring, collision-stirring, yet-to-be-named intersections.**
-
----
+I like plotting the paths I see under a microscope and trying to reproduce them in a simulation. When the paths look alike, I want to change the conditions and see if they still do.
 
 ## Philosophy
 
-### **The Pen is an Extension of the Mind**
+### The pen is an extension of the mind
 
-Text is not merely a medium, but the projection of thought onto paper.
-Writing, for me, is not just expression — it is the process of organizing the world and reconstructing the self.
+I like writing. An idea can feel perfectly clear in my head right up until I try to write the second sentence. By then, the first one usually needs work too.
 
-### **Engineering is the Embodiment of Thought**
+### Engineering gives ideas a physical form
 
-Theory that cannot be grounded cannot truly touch reality.
-I want to transform abstract ideas into systems that run, can be verified, and can be iterated.
+“Move the arm a little to the left” fits on one line. Getting the arm to move takes a coordinate system.
 
-### **Beyond Technology, Reflection Remains**
+### Beyond technology
 
-Technology can carry us further,
-but what truly determines "why we move forward" remains internal judgment, values, and inquiry.
+Kant wrote about the starry heavens above and the moral law within. I’m fond of looking up at the stars myself.
 
----
-Kant said, two things fill the mind with ever-increasing awe —
+For the ones at the top of this page, [here’s the source](https://github.com/Linmoqian/Linmoqian/blob/main/assets/images/orbit-header.svg).
 
-**The starry heavens above**: The vastness and order of the universe, the motion and laws of all things
-
-**The moral law within**: The depth and radiance of humanity, the freedom and dignity of the soul
-
-Between exploring life and writing code, I often pause to gaze at the stars and examine my heart. Technology can reach the stars, but only reflection lets the soul take root.
-
----
+</details>
 
 <p align="center">
   <img src="assets/images/led.jpg" alt="LED light display" width="300">
