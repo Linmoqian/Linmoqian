@@ -26,11 +26,13 @@ Here are a couple of things I’ve had fun building. If you like tinkering too, 
   <a href="https://github.com/Linmoqian/Yunfeng"><img src="assets/images/yunfeng.gif" alt="Yunfeng · Research Galaxy animation" width="400"></a>
 </p>
 
+> “Sir, this is going to take quite a few tokens.”
+>
+> “Wait for me, sir. I might be a little slow.”
+
 I named my personal agent Yunfeng. I use it to write code, then switch to research mode to figure out what experiment to run next.
 
 I set the question and the metric. Yunfeng proposes a plan and runs the scripts. I can look through the record of each run or step in and suggest a different direction.
-
-If Yunfeng runs experiments all night and finds out I was wrong, I’d still call that a night well spent. Especially since it was up all night and I wasn’t.
 
 **Tech stack**　`TypeScript` `React` `Rust` `Pi SDK`
 
