@@ -1,57 +1,37 @@
-<div align="center">
+# 陈林峰 · Linfeng Chen
 
-**[English](README.md)** | **[中文](README-ZH.md)**
+[English](https://github.com/Linmoqian/Linmoqian/blob/main/README.md) · **中文** · [个人博客](https://linfengchen.com)
 
----
+我在华南农业大学生命科学学院读生物科学。从小学起，我就混迹于各种机器人竞赛，填志愿时却专门奔着生物科学来了。
 
-### AI × Biology × Robotics
+做机器人时，我得先想清楚它靠什么感知周围的环境，又该在什么时候转弯。后来在显微镜下看细胞运动，我也好奇，一个细胞沿着某个方向走了一段，接下来往哪儿转，和它刚才走过的路有多大关系？
 
-**生物学背景的 AI 开发者，关注生命、智能体与工程系统的交汇。**
+## 最近在做
 
-> **“边界不是终点，而是起点。”**
+### [云枫 · Yunfeng](https://github.com/Linmoqian/Yunfeng)
 
-[个人博客](https://linfengchen.com)
+我给自己写的个人智能体工作台，平时用它写代码，也用它做计算实验。做科研时，我先定下问题和评价指标，和云枫确认实验方案。每轮结束后，可以对照脚本和结果，决定下一轮改什么。
 
-<img src="assets/images/led.jpg" alt="LED light display" width="300">
+### [Cell Runner · 贴壁细胞迁移仿真](https://github.com/Linmoqian/Cell-Runner-Rotor-Simulator)
 
-</div>
+在中国科学院物理研究所实习时，我用 RT2 分析单细胞轨迹，比较细胞在绕柱和凹腔条件下的运动。我还做了一个 Runner-Rotor 仿真器，可以调节直行与转向的平均持续时间，观察轨迹怎样变化。
 
----
+[在浏览器里运行仿真，导出轨迹数据](https://cell-runner-rotor-simulator.vercel.app/)
 
-## 关于我
+### [Pod Agent · 大豆表型高通量采集与育种分析](https://github.com/Linmoqian/pod-agent)
 
-二十岁，站在两个世界的交汇处。
+华南农业大学 · 基因组变异和重组多态性实验室
 
-我对两个问题始终着迷：
+一张照片里挤满了豆荚时，怎么把它们逐个数清楚？我用 YOLO 检测豆荚和籽粒，定位籽粒中心。为了方便回查，我在 Pod Agent 里把原始照片和表型数据按实验批次关联起来，可以直接用自然语言查找记录。
 
-> 生命的底层代码是什么
->
-> 虚拟智能如何认识世界、影响物理实体
+### X-line · 工业划线机器人
 
-我希望做的不只是“能跑起来”的代码，
-而是**能够承载思想、映射现实、并持续演化的系统**。
+我负责从机械设计、电控到视觉导航的开发。制图智能体根据自然语言指令绘制 CAD 图纸，施工智能体据此规划任务。机器人通过 ROS 2 接入全站仪和底盘，沿规划路径划线。
 
 ---
 
-## 精选项目
-
-### [claw_arm](https://github.com/Linmoqian/claw_arm)
-
-**Agent 控制机械臂**
-
-![Agent 控制机械臂演示](<movie (1).gif>)
-
-尝试将智能体逻辑接入机械臂控制流程，让决策系统与物理执行系统形成闭环。
-
-**技术栈：** `Python` `Agent` `Robotics` `Control`
-
-**项目亮点：**
-
-- 面向具身智能与智能控制场景
-- 关注“感知—决策—执行”的系统联动
-- 探索 Agent 在现实任务中的落地可能性
-
----
+<details>
+<summary>一些随笔 · 关于生命、写作与工程</summary>
 
 ## 我在思考什么
 
@@ -98,10 +78,4 @@ ATCG 写着生命最古老的程序，
 
 在探索生命与编写代码的间隙，我时常停下脚步，仰望星空，审视内心。技术可抵达星辰，唯思索能让灵魂落地生根。
 
----
-
-<div align="center">
-
-<img src="assets/github-contribution-grid-snake.svg" alt="贡献蛇图" width="100%">
-
-</div>
+</details>

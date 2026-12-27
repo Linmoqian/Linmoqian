@@ -1,106 +1,37 @@
+# Linfeng Chen · 陈林峰
 
-<div align="center">
+**English** · [中文](https://github.com/Linmoqian/Linmoqian/blob/main/README-ZH.md) · [Blog](https://linfengchen.com)
 
-**[English](README.md)** | **[中文](README-ZH.md)**
+I study biological sciences at South China Agricultural University. I started competing in robotics in elementary school and chose biology when it came time to pick a major.
 
----
+When I build a robot, I have to decide what it can sense and when it should turn. Watching cells move under a microscope got me curious about a related question. How much does a cell’s recent path tell us about its next turn?
 
-### AI × Biology × Robotics
+## What I’m working on
 
-**An AI developer with a biology background, exploring the intersection of life, agents, and engineered systems.**
+### [Yunfeng · 云枫](https://github.com/Linmoqian/Yunfeng)
 
-> **"Boundaries are not endings, but beginnings."**
+I built Yunfeng as a local-first workspace for coding and computational research. I set a research question and a metric, then review the experiment plan with the agent. After each run, I can inspect the scripts alongside the results and steer the next experiment.
 
-[Blog](https://linfengchen.com)
+### [Cell Runner · Adherent cell migration](https://github.com/Linmoqian/Cell-Runner-Rotor-Simulator)
 
-<img src="assets/images/led.jpg" alt="LED light display" width="300">
+During my internship at the Institute of Physics, Chinese Academy of Sciences, I used RT2 to compare single-cell trajectories around pillars and inside cavities. I also built a Runner-Rotor simulator where you can vary the mean duration of runs and turns and see how the paths change.
 
-</div>
+[Run the simulation in your browser and export trajectories](https://cell-runner-rotor-simulator.vercel.app/)
 
----
+### [Pod Agent · High-throughput soybean phenotyping](https://github.com/Linmoqian/pod-agent)
 
-## About Me
+South China Agricultural University · 基因组变异和重组多态性实验室
 
-At twenty, standing at the intersection of two worlds.
+I use YOLO to detect soybean pods and seeds in crowded images and locate seed centers. Pod Agent keeps each batch of measurements linked to the original images so I can look up experiment records in plain language.
 
-Two questions have always fascinated me:
+### X-line · Robotic line marking
 
-- How life encodes itself
-- How intelligence acts upon reality
-
-Thus, my interests converge along three threads:
-
-- **AI for Biology**: Using deep learning to understand biological information and sequences
-- **Embodied Intelligence**: Moving agents from "reasoning" to "acting"
-- **Modular Systems**: Building composable, scalable, and reusable engineering systems
-
-I aim to build more than just code that "runs" —
-but **systems that carry ideas, map reality, and continuously evolve.**
+I work on the robot’s mechanical design, electronics, vision and navigation. One agent translates instructions into CAD drawings. A second plans the marking task from the drawing. The robot uses ROS 2 to interface with a surveying total station and the mobile base as it follows the planned path.
 
 ---
 
-## Current Focus
-
-- Biological sequence modeling (DNA / RNA / expression prediction)
-- Agent systems and embodied intelligence
-- Deep learning system design and modular abstraction
-- Cross-disciplinary applications of AI and science
-
----
-
-## Featured Projects
-
-### 1. [DNA_CNN_predict](https://github.com/Linmoqian/DNA_CNN_predict)
-
-**CNN-based DNA Expression Prediction**
-
-![alt text](图片.png)
-
-Using convolutional neural networks to predict expression patterns from DNA sequences, exploring the mapping between sequence structure and biological function.
-
-**Tech Stack:** `Python` `PyTorch` `CNN` `Bioinformatics`
-
-**Highlights:**
-
-- Designed for DNA sequence modeling tasks
-- Includes data preprocessing, model training, and evaluation pipeline
-- Focuses on local pattern recognition in biological sequences
-
----
-
-### 2. [claw_arm](https://github.com/Linmoqian/claw_arm)
-
-**Agent-controlled Robotic Arm**
-
-![alt text](<movie (1).gif>)
-
-Integrating agent logic into robotic arm control, forming a closed loop between decision-making and physical execution.
-
-**Tech Stack:** `Python` `Agent` `Robotics` `Control`
-
-**Highlights:**
-
-- Designed for embodied intelligence and intelligent control scenarios
-- Focuses on "perception–decision–execution" system integration
-- Explores the practical deployment of agents in real-world tasks
-
----
-
-### 3. [block-builder](https://github.com/Linmoqian/block-builder)
-
-**Building-block Deep Learning System**
-
-Decomposing and recomposing deep learning pipelines into modular components, reducing experiment costs and improving system reusability and scalability.
-
-**Tech Stack:** `Python` `Deep Learning` `System Design`
-
-**Highlights:**
-
-- Emphasizes modular design of model training pipelines
-- Designed for experiment management and rapid iteration
-- Focuses on "how to build" rather than just "single-run results"
-
----
+<details>
+<summary>Reflections on biology, writing and engineering</summary>
 
 ## Reflections
 
@@ -146,4 +77,4 @@ Kant said, two things fill the mind with ever-increasing awe —
 
 Between exploring life and writing code, I often pause to gaze at the stars and examine my heart. Technology can reach the stars, but only reflection lets the soul take root.
 
-<div align="center">
+</details>
