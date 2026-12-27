@@ -2,7 +2,7 @@
 
 <img src="assets/images/orbit-header.svg" alt="Linfeng Chen · AI × Biology × Robotics" width="100%">
 
-**[English](https://github.com/Linmoqian/Linmoqian/blob/main/README.md)** | **[中文](https://github.com/Linmoqian/Linmoqian/blob/main/README-ZH.md)**　·　[个人博客](https://linfengchen.com)　·　[Yunfeng](https://github.com/Linmoqian/Yunfeng)　·　[claw_arm](https://github.com/Linmoqian/claw_arm)
+**[English](https://github.com/Linmoqian/Linmoqian/blob/main/README.md)** | **[中文](https://github.com/Linmoqian/Linmoqian/blob/main/README-ZH.md)**　·　[个人博客](https://linfengchen.com)　·　[Yunfeng](https://github.com/Linmoqian/Yunfeng)　·　[claw_arm](https://github.com/Linmoqian/claw_arm)　·　[Z-Line](#03-z-line)
 
 **我是陈林峰，学生物，喜欢写代码，也爱折腾机器人。**
 
@@ -51,6 +51,24 @@ OpenClaw 刚出来那会儿，我就想试试，能不能动动嘴让机械臂�
 比如「往左一点」。这句话写进程序之前，咱俩得先商量好，按谁的左边算？
 
 **技术栈**　`Python` `OpenClaw` `Robotics`
+
+---
+
+### 03 Z-Line
+
+**画个圈，再让机器人沿着它走一圈。**
+
+<p align="center">
+  <img src="assets/images/z-line.gif" alt="Z-Line 英文演示，设计师与建造师确认起点和方向后，从二维图纸切换到三维跟随视角" width="100%">
+</p>
+
+设计师画好图，建造师先问了一句，打哪儿出发？往哪边走？
+
+这两句还真得问。闭合曲线上，哪一点都能当起点。
+
+这段演示用了预设的英文对话。切到 3D 视图后，虚拟小车沿图纸上的蓝线走完 10.28 米，回到起点。
+
+**技术栈**　`TypeScript` `Three.js` `ROS 2`
 
 ---
 

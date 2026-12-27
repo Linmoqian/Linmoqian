@@ -2,7 +2,7 @@
 
 <img src="assets/images/orbit-header.svg" alt="Linfeng Chen · AI × Biology × Robotics" width="100%">
 
-**[English](https://github.com/Linmoqian/Linmoqian/blob/main/README.md)** | **[中文](https://github.com/Linmoqian/Linmoqian/blob/main/README-ZH.md)**　·　[Blog](https://linfengchen.com)　·　[Yunfeng](https://github.com/Linmoqian/Yunfeng)　·　[claw_arm](https://github.com/Linmoqian/claw_arm)
+**[English](https://github.com/Linmoqian/Linmoqian/blob/main/README.md)** | **[中文](https://github.com/Linmoqian/Linmoqian/blob/main/README-ZH.md)**　·　[Blog](https://linfengchen.com)　·　[Yunfeng](https://github.com/Linmoqian/Yunfeng)　·　[claw_arm](https://github.com/Linmoqian/claw_arm)　·　[Z-Line](#03-z-line)
 
 **I’m Linfeng Chen. I study biology, write code and tinker with robots.**
 
@@ -14,7 +14,7 @@
 
 I started competing in robotics in elementary school. These days I study biology at South China Agricultural University. One of my favorite questions is how cells turn, so I track their paths under a microscope.
 
-Here are a couple of things I’ve had fun building. If you like tinkering too, I’d love to hear what you’re working on.
+Here are a few things I’ve had fun building. If you like tinkering too, I’d love to hear what you’re working on.
 
 ## Featured projects
 
@@ -53,6 +53,24 @@ When OpenClaw came out, I wanted to see if I could talk a robotic arm into doing
 Whose left?
 
 **Tech stack**　`Python` `OpenClaw` `Robotics`
+
+---
+
+### 03 Z-Line
+
+**Draw a loop. Send a robot around it.**
+
+<p align="center">
+  <img src="assets/images/z-line.gif" alt="Z-Line Designer and Builder agree on a route, then switch from a 2D drawing to a 3D follow camera" width="100%">
+</p>
+
+The Designer finishes the drawing. The Builder has two questions. Where do I start? Which way do I go?
+
+Fair enough. Every point on a closed loop is a perfectly good starting point.
+
+This demo uses a scripted exchange. In the 3D view, the virtual robot follows the blue line for 10.28 m and returns to the start.
+
+**Tech stack**　`TypeScript` `Three.js` `ROS 2`
 
 ---
 
