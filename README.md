@@ -23,7 +23,7 @@ Here are a couple of things I’ve had fun building. If you like tinkering too, 
 **A maple hidden in the clouds, rustling in the forest.**
 
 <p align="center">
-  <a href="https://github.com/Linmoqian/Yunfeng"><img src="assets/images/yunfeng.gif" alt="Yunfeng · Research Galaxy animation" width="400"></a>
+  <a href="https://github.com/Linmoqian/Yunfeng"><img src="assets/images/yunfeng-plaza.gif" alt="Yunfeng Plaza · Picking up a task and reporting back" width="100%"></a>
 </p>
 
 > “Sir, this is going to take quite a few tokens.”

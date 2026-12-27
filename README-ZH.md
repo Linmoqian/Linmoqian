@@ -23,7 +23,7 @@
 **云中之枫，匿于云中，而飒于林。**
 
 <p align="center">
-  <a href="https://github.com/Linmoqian/Yunfeng"><img src="assets/images/yunfeng.gif" alt="云枫 · 科研星河循环动画" width="400"></a>
+  <a href="https://github.com/Linmoqian/Yunfeng"><img src="assets/images/yunfeng-plaza.gif" alt="云枫广场 · 领任务，回来交差" width="100%"></a>
 </p>
 
 > “先生，这得要不少token”
